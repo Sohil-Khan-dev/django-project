@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> {% block title %} Home {% endblock %} </title>
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'home.css' %}">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+<body>
+
+    <header>
+        <div id="title">Samyak</div>
+        <nav>
+            <a href="/">Home</a>
+            <a href="/about/">About</a>
+            <a href="/courses/">Courses</a>
+            <a href="/trainer/">Trainer</a>
+            <a href="/internship/">Internship</a>
+        </nav>
+    </header>
+
+    <main>
+        {% block content %}
+        {% endblock %}
+    </main>
+
+    <footer>
+        <div>
+            <i class="fa fa-instagram" style="font-size: 24px;"></i>
+            <i class="fa fa-whatsapp" style="font-size: 24px;"></i>
+            <i class="fa fa-youtube-play" style="font-size: 24px;"></i>
+            <i class="fa fa-github" style="font-size: 24px;"></i>
+            <i class="fa fa-twitter" style="font-size: 24px;"></i>
+            <i class="fa fa-linkedin-square" style="font-size: 24px;"></i>
+        </div>
+
+        <p id="copywright">Copyright © 2026 All Rights Reserved</p>
+    </footer>
+    
+</body>
+</html>
